@@ -19,4 +19,6 @@ https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6/b
 
 ![](https://www.returngis.net/wp-content/uploads/2021/04/Jira-logo.png)
 
-![]("https://aid-frontend.prod.atl-paas.net/atlassian-id/front-end/5.0.253/favicon.ico)
+![](https://aid-frontend.prod.atl-paas.net/atlassian-id/front-end/5.0.253/favicon.ico)
+
+![](http://www.w3.org/2000/svg)
