@@ -15,7 +15,7 @@
 |Tutor:|Ing. Fabian Medina|
 ***
 ## Proyecto en Jira
-https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6/backlog
+https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6
 
 ![](https://www.returngis.net/wp-content/uploads/2021/04/Jira-logo.png)
 
