@@ -2,7 +2,7 @@
 
 |#|Épica|Identificador|Nombre|Descripción|Responsable|Revisión|
 |---|---|---|---|---|---|---|
-|1|Gestionar Favoritos|[GF01]()|Dar el atributo de favorito a una canción|**COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Darwin Moreno|@Mauricio Corredor|
+|1|Gestionar Favoritos|[GF01](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF01)|Dar el atributo de favorito a una canción|**COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Darwin Moreno|@Mauricio Corredor|
 |2|Gestionar Favoritos|[GF02]()|Quitar el atributo de favorito a una canción|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Mauricio Corredor|@Veiko Quiroz|
 |3|Gestionar Favoritos|[GF03]()|Ordenar canciones favoritas|**COMO** usuario de la aplicación **DESEO** poder ver de manera ordenadas las canciones favoritas siendo estas ubicadas en las primeras posiciones PARA que sea mas visible, fácil uso y búsqueda.  |@Veiko Quiroz|@Ricardo Arango|
 |4|Gestionar Favoritos|[GF04]()|Quitar atributo favorito a Canción| |@Ricardo Arango|@Darwin Moreno|
