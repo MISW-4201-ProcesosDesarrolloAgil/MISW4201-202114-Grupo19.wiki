@@ -6,8 +6,7 @@
   
 |Nombre   |Ubicación (url/directorio)   |Propósito   |  
 |---|---|---|  
-|  
-MISW4201-202114-Grupo19   |https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19 |<< Propósito repositorio >>   |  
+|MISW4201-202114-Grupo19   |https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19 |<< Propósito repositorio >>   |  
   
     
 ### Ramas  
