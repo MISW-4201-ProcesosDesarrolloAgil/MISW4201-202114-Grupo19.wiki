@@ -19,8 +19,9 @@
 |Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |  
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |  
   
-    
+
 ### Acuerdos  
+---
 | Acción| Quién| Cuándo| Dónde |  
 |---------------|------------------|---------------|------------------ |  
 | Clonar el repositorio central| El equipo de desarrolladores|  Al iniciar el proyecto  | A la maquina local de cada desarrollador |  
