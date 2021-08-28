@@ -10,22 +10,22 @@
 |6|Gestionar Favoritos|[GF06]()|Quitar atributo favorito a Álbum| |@Mauricio Corredor|@Veiko Quiroz|
 |7|Gestionar Favoritos|[GF07]()|Buscar Álbum favorito| |@Veiko Quiroz|@Ricardo Arango|
 |8|Gestionar Favoritos|[GF08]()|Ordenar Álbumes| |@Ricardo Arango|@Darwin Moreno|
-|9|Gestionar Favoritos|[FE01]()|Filtrar Canción por genero| |@Darwin Moreno|@Mauricio Corredor|
-|10|Gestionar Favoritos|[FE02]()|Filtrar Canción por nombre| |@Mauricio Corredor|@Veiko Quiroz|
-|11|Gestionar Favoritos|[FE03]()|Filtrar Cancion por interprete| |@Veiko Quiroz|@Ricardo Arango|
-|12|Gestionar Favoritos|[FE04]()|Filtrar Álbum por género| |@Ricardo Arango|@Darwin Moreno|
-|13|Gestionar Favoritos|[FE05]()|Filtrar Álbum por nombre| |@Darwin Moreno|@Mauricio Corredor|
-|14|Gestionar Favoritos|[FE06]()|Filtrar Álbum por interprete| |@Mauricio Corredor|@Veiko Quiroz|
-|15|Gestionar Favoritos|[CA01]()|| |@Veiko Quiroz|@Ricardo Arango|
-|16|Gestionar Favoritos|[CA02]()|| |@Ricardo Arango|@Darwin Moreno|
-|17|Gestionar Favoritos|[CA03]()|| |@Darwin Moreno|@Mauricio Corredor|
-|18|Gestionar Favoritos|[CH01]()|| |@Mauricio Corredor|@Veiko Quiroz|
-|19|Gestionar Favoritos|[CH02]()|| |@Veiko Quiroz|@Ricardo Arango|
-|20|Gestionar Favoritos|[CH03]()|| |@Ricardo Arango|@Darwin Moreno|
-|21|Gestionar Favoritos|[GP01]()|| |@Darwin Moreno|@Mauricio Corredor|
-|22|Gestionar Favoritos|[GP02]()|| |@Mauricio Corredor|@Veiko Quiroz|
-|23|Gestionar Favoritos|[GP03]()|| |@Veiko Quiroz|@Ricardo Arango|
-|24|Gestionar Favoritos|[GN01]()|| |@Ricardo Arango|@Darwin Moreno|
-|25|Gestionar Favoritos|[GN02]()|| |@Darwin Moreno|@Mauricio Corredor||2|Gestionar Favoritos|[GF01]()|| |@Mauricio Corredor|@Veiko Quiroz|
-|26|Gestionar Favoritos|[UI01]()|| |@Veiko Quiroz|@Ricardo Arango|
-|27|Gestionar Favoritos|[UI02]()|| |@Ricardo Arango|@Darwin Moreno|
+|9|Filtrar álbumes y canciones|[FE01]()|Filtrar Canción por genero| |@Darwin Moreno|@Mauricio Corredor|
+|10|Filtrar álbumes y canciones|[FE02]()|Filtrar Canción por nombre| |@Mauricio Corredor|@Veiko Quiroz|
+|11|Filtrar álbumes y canciones|[FE03]()|Filtrar Cancion por interprete| |@Veiko Quiroz|@Ricardo Arango|
+|12|Filtrar álbumes y canciones|[FE04]()|Filtrar Álbum por género| |@Ricardo Arango|@Darwin Moreno|
+|13|Filtrar álbumes y canciones|[FE05]()|Filtrar Álbum por nombre| |@Darwin Moreno|@Mauricio Corredor|
+|14|Filtrar álbumes y canciones|[FE06]()|Filtrar Álbum por interprete| |@Mauricio Corredor|@Veiko Quiroz|
+|15|Compartir con amigos|[CA01]()|Listar usuarios registrados| |@Veiko Quiroz|@Ricardo Arango|
+|16|Compartir con amigos|[CA02]()|Compartir canción con usuario| |@Ricardo Arango|@Darwin Moreno|
+|17|Compartir con amigos|[CA03]()|Compartir Álbum con usuario| |@Darwin Moreno|@Mauricio Corredor|
+|18|Crear hilos de conversación|[CH01]()|Comentar Álbum compartido| |@Mauricio Corredor|@Veiko Quiroz|
+|19|Crear hilos de conversación|[CH02]()|Comentar Canción compartida| |@Veiko Quiroz|@Ricardo Arango|
+|20|Crear hilos de conversación|[CH03]()|Crear comentario de un comentario (un nivel)| |@Ricardo Arango|@Darwin Moreno|
+|21|Gestionar puntuación de usuarios|[GP01]()|Dar puntuación a usuario| |@Darwin Moreno|@Mauricio Corredor|
+|22|Gestionar puntuación de usuarios|[GP02]()|Calcular promedio puntuación de usuario| |@Mauricio Corredor|@Veiko Quiroz|
+|23|Gestionar puntuación de usuarios|[GP03]()|Publicar puntuación| |@Veiko Quiroz|@Ricardo Arango|
+|24|Gestionar Notificaciones|[GN01]()|Crear notificación| |@Ricardo Arango|@Darwin Moreno|
+|25|Gestionar Notificaciones|[GN02]()|Enviar notificación a usuario| |@Darwin Moreno|@Mauricio Corredor|
+|26|Mejorar UI|[UI01]()|Logo| |@Veiko Quiroz|@Ricardo Arango|
+|27|Mejorar UI|[UI02]()|Otros| |@Ricardo Arango|@Darwin Moreno|
