@@ -4,10 +4,10 @@
 ### Repositorios  
 ---  
   
-|Nombre   |Ubicación (url/directorio)   |Propósito   |  
-|---|---|---|  
-|MISW4201-202114-Grupo19   |https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19 |<< Propósito repositorio >>   |  
-  
+|Nombre   |Herramienta |Ubicación (url/directorio)   |Propósito   |  
+|---|---|--|---|  
+|MISW4201-202114-Grupo19  |Github |https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19 |Control de versiones de la aplicación, repositorio documental |  
+|Grupo19-Ionic App |Jira|https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6/backlog |Seguimiento y control del product backlog y seguimientos a las HU de cada sprint |  
     
 ### Ramas  
 ---  
