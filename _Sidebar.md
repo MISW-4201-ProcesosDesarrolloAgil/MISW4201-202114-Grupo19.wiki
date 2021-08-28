@@ -6,6 +6,7 @@
 ***
 **Visión del proyecto**
 * [Visual User Story Map (USM)](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Visual-User-Story-Map-(USM))
+* [Product Backlog priorizado (Listado HUs)]()
 ***
 Flujo de trabajo
 * [Flujo de trabajo](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Flujo-de-Trabajo)
