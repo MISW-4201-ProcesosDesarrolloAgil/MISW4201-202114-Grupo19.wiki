@@ -7,19 +7,19 @@
 |3|Gestionar Favoritos|[GF03]()|Ordenar canciones favoritas|**COMO** usuario de la aplicación **DESEO** poder ver de manera ordenadas las canciones favoritas siendo estas ubicadas en las primeras posiciones PARA que sea mas visible, fácil uso y búsqueda.  |@Veiko Quiroz|@Ricardo Arango|3|
 |4|Gestionar Favoritos|[GF04]()|Quitar atributo favorito a Canción| |@Ricardo Arango|@Darwin Moreno|3|
 |5|Gestionar Favoritos|[GF05]()|Dar atributo favorito a Álbum| |@Darwin Moreno|@Mauricio Corredor|3|
-|6|Gestionar Favoritos|[GF06]()|Quitar atributo favorito a Álbum| |@Mauricio Corredor|@Veiko Quiroz|3|
+|6|Gestionar Favoritos|[GF06]()|Quitar atributo favorito a Álbum|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a un Album, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y de esta manera que no salgan cuando se listen, dado que no son de mi gusto  |@Mauricio Corredor|@Veiko Quiroz|3|
 |7|Gestionar Favoritos|[GF07]()|Buscar Álbum favorito| |@Veiko Quiroz|@Ricardo Arango|3|
 |8|Gestionar Favoritos|[GF08]()|Ordenar Álbumes| |@Ricardo Arango|@Darwin Moreno||
 |9|Filtrar álbumes y canciones|[FE01]()|Filtrar Canción por genero| |@Darwin Moreno|@Mauricio Corredor||
-|10|Filtrar álbumes y canciones|[FE02]()|Filtrar Canción por nombre| |@Mauricio Corredor|@Veiko Quiroz||
+|10|Filtrar álbumes y canciones|[FE02]()|Filtrar Canción por nombre| **COMO** usuario de la plataforma **QUIERO** poder filtrar el listado de los Albumes y las canciones por el nombre que desee, **PARA** encontrar rapidamente la cancion o Album al cual deseo ver el detalle y poder tomar acciones como compartir, reproducir, o seleccionar como favorita|@Mauricio Corredor|@Veiko Quiroz||
 |11|Filtrar álbumes y canciones|[FE03]()|Filtrar Cancion por interprete| |@Veiko Quiroz|@Ricardo Arango||
 |12|Filtrar álbumes y canciones|[FE04]()|Filtrar Álbum por género| |@Ricardo Arango|@Darwin Moreno||
 |13|Filtrar álbumes y canciones|[FE05]()|Filtrar Álbum por nombre| |@Darwin Moreno|@Mauricio Corredor||
-|14|Filtrar álbumes y canciones|[FE06]()|Filtrar Álbum por interprete| |@Mauricio Corredor|@Veiko Quiroz||
+|14|Filtrar álbumes y canciones|[FE06]()|Filtrar Álbum por interprete| **COMO** usuario de la plataforma **QUIERO** poder filtrar un Album por interprete, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y tener el listado de los Albumes de un interprete específico|@Mauricio Corredor|@Veiko Quiroz|5|
 |15|Compartir con amigos|[CA01]()|Listar usuarios registrados| |@Veiko Quiroz|@Ricardo Arango||
 |16|Compartir con amigos|[CA02]()|Compartir canción con usuario| |@Ricardo Arango|@Darwin Moreno||
 |17|Compartir con amigos|[CA03]()|Compartir Álbum con usuario| |@Darwin Moreno|@Mauricio Corredor||
-|18|Crear hilos de conversación|[CH01]()|Comentar Álbum compartido| |@Mauricio Corredor|@Veiko Quiroz|
+|18|Crear hilos de conversación|[CH01]()|Comentar Álbum compartido| **COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a un Album, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y para tener el listado de los Albumes que mas me gustan |@Mauricio Corredor|@Veiko Quiroz|5|
 |19|Crear hilos de conversación|[CH02]()|Comentar Canción compartida| |@Veiko Quiroz|@Ricardo Arango||
 |20|Crear hilos de conversación|[CH03]()|Crear comentario de un comentario (un nivel)| |@Ricardo Arango|@Darwin Moreno||
 |21|Gestionar puntuación de usuarios|[GP01]()|Dar puntuación a usuario| |@Darwin Moreno|@Mauricio Corredor||
