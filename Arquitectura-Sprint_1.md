@@ -10,7 +10,7 @@
 
 ## 3 - Vista de información
 ### Modelo de clases
-![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Mockups%20HUs%20(3)-SP1-Vista%20Informacion%20-%20Clases.png)
+![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Mockups%20HUs%20(3)-SP1-Vista%20Informacion%20-%20Clases_.png)
 
 ### Diagrama de flujo
 ![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Mockups%20HUs%20(3)-SP1-Diag_flujo.png)
