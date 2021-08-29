@@ -1,6 +1,6 @@
 ## Backlog de Historias de Usuario priorizadas
 
-|#|Épica|Identificador|Nombre|Descripción|Responsable|Revisión|PHU|
+|#|Épica|Identificador HU|Nombre HU|Descripción|Responsable|Revisión|PHU|
 |---|---|---|---|---|---|---|---|
 |1|Gestionar Favoritos|[GF01](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF01)|Dar el atributo de favorito a una canción|**COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Darwin Moreno|@Mauricio Corredor|5|
 |2|Gestionar Favoritos|[GF02](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF02)|Quitar el atributo de favorito a una canción|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Mauricio Corredor|@Veiko Quiroz|5|
