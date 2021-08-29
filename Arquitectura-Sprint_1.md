@@ -13,7 +13,7 @@
 ![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Mockups%20HUs%20(3)-SP1-Vista%20Informacion%20-%20Clases.png)
 
 ### Diagrama de flujo
-
+![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Mockups%20HUs%20(3)-SP1-Diag_flujo.png)
 ## 4 - Vista de despliegue
 ### Modelo de despliegue
 ![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Modelo%20Despliegue%20-%20Incial.png)
