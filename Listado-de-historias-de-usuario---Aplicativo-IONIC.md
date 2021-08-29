@@ -25,6 +25,5 @@
 |21|Gestionar Favoritos|[GF04](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF04)|Quitar atributo favorito a Canción|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma  |@Ricardo Arango|@Darwin Moreno|3|
 |22|Gestionar Favoritos|[GF05](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF05)|Dar atributo favorito a Álbum|**COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a un álbum **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Darwin Moreno|@Mauricio Corredor|3|
 |23|Gestionar Favoritos|[GF06](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF06)|Quitar atributo favorito a Álbum|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a un Album, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y de esta manera que no salgan cuando se listen, dado que no son de mi gusto  |@Mauricio Corredor|@Veiko Quiroz|3|
-|25|Gestionar Favoritos|[GF08](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF08)|Ordenar Álbumes|**COMO** usuario de la aplicación **DESEO** poder ver de manera ordenadas los albumes siendo estos ubicadas en la pestaña album PARA que sea mas visible, fácil uso y búsqueda. |@Ricardo Arango|@Darwin Moreno||
-|26|Mejorar UI|[UI01]()|Logo| |@Veiko Quiroz|@Ricardo Arango||
-|27|Mejorar UI|[UI02]()|Otros| |@Ricardo Arango|@Darwin Moreno||
+|24|Mejorar UI|[UI01]()|Logo| |@Veiko Quiroz|@Ricardo Arango||
+|25|Mejorar UI|[UI02]()|Otros| |@Ricardo Arango|@Darwin Moreno||
