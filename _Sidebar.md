@@ -18,7 +18,7 @@
 * [Generalidades del proyecto ICONIC](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Generalidades-Proyecto-ICONIC)
 
 - **Estrategia de arquitectura - General**
-* [A. Arquitectura inicial]()
+* [A. Arquitectura inicial](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/A---Arquitectura-inicial)
 * [B. Arquitectura Sprint 1]()
 * [C. Arquitectura Sprint 2]()
 * [D. Arquitectura Sprint 3]()
