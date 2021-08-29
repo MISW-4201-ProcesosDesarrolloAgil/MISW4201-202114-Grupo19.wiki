@@ -19,7 +19,7 @@
 |15|Compartir con amigos|[CA01]()|Listar usuarios registrados| |@Veiko Quiroz|@Ricardo Arango||
 |16|Compartir con amigos|[CA02]()|Compartir canción con usuario| |@Ricardo Arango|@Darwin Moreno||
 |17|Compartir con amigos|[CA03]()|Compartir Álbum con usuario| |@Darwin Moreno|@Mauricio Corredor||
-|18|Crear hilos de conversación|[CH01]()|Comentar Álbum compartido| **COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a un Album, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y para tener el listado de los Albumes que mas me gustan |@Mauricio Corredor|@Veiko Quiroz|5|
+|18|Crear hilos de conversación|[CH01]()|Comentar Álbum compartido| **COMO** usuario de la plataforma **QUIERO** poder comentar en un hilo de un ALbum **PARA** que los ususarios a quienes se les compartio el Album, puedan hacer los comentarios con respecto a cualquier detalle del album |@Mauricio Corredor|@Veiko Quiroz|7|
 |19|Crear hilos de conversación|[CH02]()|Comentar Canción compartida| |@Veiko Quiroz|@Ricardo Arango||
 |20|Crear hilos de conversación|[CH03]()|Crear comentario de un comentario (un nivel)| |@Ricardo Arango|@Darwin Moreno||
 |21|Gestionar puntuación de usuarios|[GP01]()|Dar puntuación a usuario| |@Darwin Moreno|@Mauricio Corredor||
