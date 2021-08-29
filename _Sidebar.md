@@ -17,7 +17,13 @@ Flujo de trabajo
 **Arquitectura del sistema**
 * [Generalidades del proyecto ICONIC](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Generalidades-Proyecto-ICONIC)
 
-> [1. Arquitectura General]()
+* [A. Arquitectura General]()
+* [B. Arquitectura inicial]()
+* [C. Arquitectura Sprint 1]()
+* [D. Arquitectura Sprint 2]()
+* [E. Arquitectura Sprint 3]()
+
+
 
 ***
 **Documentación para usuarios**
