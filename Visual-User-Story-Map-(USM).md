@@ -4,5 +4,5 @@
 **link a Product backlog (Jira) priorizado:**
  https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6/backlog
 
-![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/User%20Story%20Map%20v2.png)
+![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Grupo19_Mapa_historias_de_usuario_IONIC%20-%20Frame%201.pdf)
 
