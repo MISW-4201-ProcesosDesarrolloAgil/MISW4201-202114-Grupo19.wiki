@@ -15,7 +15,7 @@
 |11|Filtrar álbumes y canciones|[FE03]()|Filtrar Cancion por interprete| |@Veiko Quiroz|@Ricardo Arango||
 |12|Filtrar álbumes y canciones|[FE04]()|Filtrar Álbum por género| |@Ricardo Arango|@Darwin Moreno||
 |13|Filtrar álbumes y canciones|[FE05]()|Filtrar Álbum por nombre|**COMO** usuario de la plataforma **QUIERO** poder filtrar un Album por nombre, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y poder obtener rápidamente acceso a un álbum conociendo su nombre |@Darwin Moreno|@Mauricio Corredor||
-|14|Filtrar álbumes y canciones|[FE06]()|Filtrar Álbum por interprete| **COMO** usuario de la plataforma **QUIERO** poder filtrar un Album por interprete, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y tener el listado de los Albumes de un interprete específico|@Mauricio Corredor|@Veiko Quiroz|5|
+|14|Filtrar álbumes y canciones|[FE06](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/FE06)|Filtrar Álbum por interprete| **COMO** usuario de la plataforma **QUIERO** poder filtrar un Album por interprete, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y tener el listado de los Albumes de un interprete específico|@Mauricio Corredor|@Veiko Quiroz|5|
 |15|Compartir con amigos|[CA01]()|Listar usuarios registrados| |@Veiko Quiroz|@Ricardo Arango||
 |16|Compartir con amigos|[CA02]()|Compartir canción con usuario| |@Ricardo Arango|@Darwin Moreno||
 |17|Compartir con amigos|[CA03]()|Compartir Álbum con usuario| |@Darwin Moreno|@Mauricio Corredor||
