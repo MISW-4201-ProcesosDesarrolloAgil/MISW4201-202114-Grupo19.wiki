@@ -7,7 +7,7 @@
 |3|Gestionar Favoritos|[GF03]()|Ordenar canciones favoritas|**COMO** usuario de la aplicación **DESEO** poder ver de manera ordenadas las canciones favoritas siendo estas ubicadas en las primeras posiciones PARA que sea mas visible, fácil uso y búsqueda.  |@Veiko Quiroz|@Ricardo Arango|3|
 |4|Gestionar Favoritos|[GF04]()|Quitar atributo favorito a Canción| |@Ricardo Arango|@Darwin Moreno|3|
 |5|Gestionar Favoritos|[GF05]()|Dar atributo favorito a Álbum| |@Darwin Moreno|@Mauricio Corredor|3|
-|6|Gestionar Favoritos|[GF06]()|Quitar atributo favorito a Álbum|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a un Album, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y de esta manera que no salgan cuando se listen, dado que no son de mi gusto  |@Mauricio Corredor|@Veiko Quiroz|3|
+|6|Gestionar Favoritos|[GF06](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF06)|Quitar atributo favorito a Álbum|**COMO** usuario de la plataforma **QUIERO** poder quitar la calidad de favorito a un Album, **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma y de esta manera que no salgan cuando se listen, dado que no son de mi gusto  |@Mauricio Corredor|@Veiko Quiroz|3|
 |7|Gestionar Favoritos|[GF07]()|Buscar Álbum favorito| |@Veiko Quiroz|@Ricardo Arango|3|
 |8|Gestionar Favoritos|[GF08]()|Ordenar Álbumes| |@Ricardo Arango|@Darwin Moreno||
 |9|Filtrar álbumes y canciones|[FE01]()|Filtrar Canción por genero| |@Darwin Moreno|@Mauricio Corredor||
