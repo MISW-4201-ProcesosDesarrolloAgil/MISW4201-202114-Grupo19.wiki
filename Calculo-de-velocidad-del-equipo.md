@@ -1,0 +1,1 @@
+### Para ver el archivo de calculo de velocidad de; equipo ir al siguiente [LINK](https://uniandes-my.sharepoint.com/:b:/g/personal/d_moreno11_uniandes_edu_co/ESdFIDlVr8tJulXEsiBJIuYBgsGIjyFKxn_71Vnbi_-sfw?e=lWebCO)
