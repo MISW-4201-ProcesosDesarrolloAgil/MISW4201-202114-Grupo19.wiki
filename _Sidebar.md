@@ -11,7 +11,7 @@
 **Flujo de trabajo**
 * [Flujo de trabajo](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Flujo-de-Trabajo)
 * [Identificación de riesgos](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Identificación-de-Riesgos)
-* Velocidad del equipo para PHU
+* [Velocidad del equipo para PHU](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Calculo-de-velocidad-del-equipo)
 ***
 **Requerimientos**
 
