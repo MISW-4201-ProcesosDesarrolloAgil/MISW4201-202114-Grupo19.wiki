@@ -1,6 +1,7 @@
 ## Backlog de Historias de Usuario priorizadas
-#### Ver el PBL y sprint 1 en Jira [aqui](https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6/backlog?selectedIssue=G19-13).
-
+#### * Ver el PBL y sprint 1 en Jira [aqui](https://procesos-agiles-test.atlassian.net/jira/software/projects/G19/boards/6/backlog?selectedIssue=G19-13).
+#### * Para ver el video de concenso para la evaluación de los puntos de historia de PBL ver [aqui](https://uniandes-my.sharepoint.com/:v:/g/personal/malec_uniandes_edu_co/EaFLCqZ18ExCh7qu3vZZGckBVxcmbnFWeuzVDyzFCWhS6g?e=4zpPPC). 
+---
 |#|Épica|Identificador HU|Nombre HU|Descripción|Responsable|Revisión|PHU|
 |---|---|---|---|---|---|---|---|
 |1|Gestionar Favoritos|[GF01](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/GF01)|Dar el atributo de favorito a una canción|**COMO** usuario de la plataforma **QUIERO** poder dar la calidad de favorito a una canción **PARA** que sirva de criterio de filtrado y búsqueda dentro de la plataforma |@Darwin Moreno|@Mauricio Corredor|3|
