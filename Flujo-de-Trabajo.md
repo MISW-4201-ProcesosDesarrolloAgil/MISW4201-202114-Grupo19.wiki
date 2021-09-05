@@ -25,7 +25,7 @@
 | Acción| Quién| Cuándo| Dónde |  
 |---------------|------------------|---------------|------------------ |  
 | Clonar el repositorio central| El equipo de desarrolladores|  Al iniciar el proyecto  | A la maquina local de cada desarrollador |  
-| Desde la rama Develop se saca la rama Feature | El desarrollador responsable de la HUXXX | Durante el desarrollo | En la maquina local de cada desarrollador y en el remoto |  
+| Desde la rama Develop se saca la rama Feature, el nombre de la rama debe ser <Feature>/<nombre HU> | El desarrollador responsable de la HUXXX | Durante el desarrollo | En la maquina local de cada desarrollador y en el remoto |  
 | Se hace el desarrollo en feature de la rama local feature y se hace luego push a la feature remoto | El desarrollador responsable de la HUXXX | Al finalizar el desarrollo de la feature. Verificar que se corrieron y se pasaron todos los tests| En la maquina local de cada desarrollador. |  
 | se hace un Pull Request para pedir aprobacion de Merge con la rama develop desde feature| El desarrollador responsable de la HUXXX | Pull Request| Repositorio remoto |  
 | desde la rama develop se saca una rama release | El desarrollador responsable de la HUXXX | cuando se va a subir a Release| Repositorio remoto |  
