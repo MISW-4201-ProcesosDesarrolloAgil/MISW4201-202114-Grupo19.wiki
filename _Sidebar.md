@@ -24,6 +24,7 @@
 * [B. Arquitectura Sprint 1](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Arquitectura-Sprint_1)
   * [Reuniones de seguimiento diarias](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Reuniones-Daily-meeting)  
   * [Retrospectiva sprint 1](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Retrospectiva-Sprint-1)
+  * [Video del release Uno](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Presentacion-del-producto)
 * [C. Arquitectura Sprint 2]()
 * [D. Arquitectura Sprint 3]()
 
