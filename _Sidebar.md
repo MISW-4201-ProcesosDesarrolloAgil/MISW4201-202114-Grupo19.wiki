@@ -27,6 +27,7 @@
   * [Retrospectiva sprint 1](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Retrospectiva-Sprint-1)
   * [Video del release Uno](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Presentacion-del-producto)
 * [C. Arquitectura Sprint 2]()
+  * [Velocidad del equipo para PHU]()
 * [D. Arquitectura Sprint 3]()
 
 ***
