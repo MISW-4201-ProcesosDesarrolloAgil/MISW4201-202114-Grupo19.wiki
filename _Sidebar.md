@@ -28,6 +28,9 @@
   * [Video del release Uno](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Presentacion-del-producto)
 * [C. Arquitectura Sprint 2]()
   * [Velocidad del equipo para PHU](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Calculo-de-velocidad-del-equipo---sprint-2)
+  * [Reuniones de seguimiento diarias]()
+  * [Retrospectiva sprint 2]()
+  * [Bad smells y refactoring sprint 2]()
 * [D. Arquitectura Sprint 3]()
 
 ***
