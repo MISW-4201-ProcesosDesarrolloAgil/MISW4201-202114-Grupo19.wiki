@@ -35,7 +35,7 @@
 
 ***
 **Documentación para usuarios**
-* Presentación producto luego del sprint 2
+* [Presentación producto luego del sprint 2](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo19/wiki/Presentación-Producto---Luego-de-sprint-2)
 ***
 **Seguimiento y control**
 
