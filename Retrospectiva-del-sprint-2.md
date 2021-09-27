@@ -5,3 +5,6 @@
 
 ---
 
+![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Retrospectiva%20analisis%20SP2.png)
+
+---
