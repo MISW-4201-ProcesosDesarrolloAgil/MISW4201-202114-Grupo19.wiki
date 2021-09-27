@@ -5,5 +5,5 @@
 
 ---
 
-![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Pantalla%20principal%20Interface%20sprint%202.png)
+![](https://github.com/mgdarwin/ImagenesRecursos/blob/main/Pantalla%20principal%20Interface%20sprint%202_.png)
 ---
