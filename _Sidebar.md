@@ -35,7 +35,7 @@
 
 ***
 **Documentación para usuarios**
-
+* Presentación producto luego del sprint 2
 ***
 **Seguimiento y control**
 
